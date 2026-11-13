@@ -70,7 +70,7 @@ All values are made up.
   "currency": "KRW",
   "rating": 4.5,
   "reviewCount": 1280,
-  "isRocket": true,
+  "fastDelivery": true,
   "url": "https://www.example.com/products/1000000001"
 }
 ```
