@@ -14,6 +14,7 @@ Short, practical guides on getting structured data out of well-known websites an
 - **[Businesses-for-sale data for the United States](businesses-for-sale-usa/README.md)** - Asking prices, SDE and broker data from small-business listings, public datasets that complement them, and how to compute valuation multiples
 - **[Job listings data for Australia and New Zealand](job-listings-australia/README.md)** - Which fields job boards expose, how to track salaries and demand, and the options for collecting it
 - **[Marketplace price data for South Korea](marketplace-prices-south-korea/README.md)** - Price, list-price and delivery fields on Korean marketplace listings, official price sources, and options for tracking them
+- **[Marketplace price data for the Netherlands](marketplace-prices-netherlands/README.md)** - Price, special-offer and delivery fields on Dutch marketplace listings, official price indices, and options for tracking them
 
 ## How these guides work
 
