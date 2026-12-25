@@ -17,6 +17,7 @@ Short, practical guides on getting structured data out of well-known websites an
 - **[Marketplace price data for the Netherlands](marketplace-prices-netherlands/README.md)** - Price, special-offer and delivery fields on Dutch marketplace listings, official price indices, and options for tracking them
 - **[Property listings data for the UAE](real-estate-listings-uae/README.md)** - Sale and rent fields on Dubai and Abu Dhabi listings, official transaction data, and options for tracking asking prices
 - **[Marketplace price data for Turkey](marketplace-prices-turkey/README.md)** - Price, campaign-badge and seller fields on Turkish marketplace listings, official price indices, and options for tracking them
+- **[Property listings data for Russia](real-estate-listings-russia/README.md)** - Price, area, floor and metro-distance fields on Russian property listings, official price statistics, and options for tracking asking prices
 
 ## How these guides work
 
